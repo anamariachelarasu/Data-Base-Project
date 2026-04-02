@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Clienti_Rezervari_fk" directorySegmentName="seg_0" id="84CD1EF2-35CB-B98A-2A91-306BC9AE5D8E">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:01:40 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<sourcePk>C39DE831-0EEF-C233-16B9-31759D80D148</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>face</nameOnSource>
+<nameOnTarget>apartine</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>5E3022C8-F21E-1B53-C167-A3F0B79AB603</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>0531FD89-6BD8-B867-FAE7-195A7628AE05</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

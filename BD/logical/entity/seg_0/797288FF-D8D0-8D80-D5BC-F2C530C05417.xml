@@ -1,0 +1,106 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="797288FF-D8D0-8D80-D5BC-F2C530C05417" name="Adrese">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:38:50 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_adresa" id="A0E0D61A-8EB7-7DCD-9156-9CCD10A813D4">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:39:07 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="strada" id="629A34F8-23A6-9D42-B2FB-244FDC98D0D3">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:39:21 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_postal" id="AAB1F319-2F1A-0AA8-41F9-6DD8A94BC68F">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:39:41 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<constraintName>Adrese_cod_postal_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>6</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(cod_postal) = 6"/>
+</checkConstraint>
+<ownDataTypeParameters>6,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="oras" id="88C17A16-A9D0-D6E9-1D9C-65BCF1EDA250">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:39:57 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_client" id="7D9D1C83-414B-A3DD-98F3-5B082A8C1920">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:02:18 UTC</createdTime>
+<generatorID>BD1DDD73-6C9E-3E40-93D9-0D053BF2147D</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<referedAttribute>1F90171D-173A-4267-A1E2-4DD015DAC1C3</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="768D307A-9AEB-CC13-C803-56D2CBED2CF9" name="Adrese PK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:39:19 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>A0E0D61A-8EB7-7DCD-9156-9CCD10A813D4</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Rezervari_Plati_fk" directorySegmentName="seg_0" id="D7EDAC1E-95E5-3E1A-00BD-F45441451F64">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:54:35 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<sourcePk>5EFC330C-3D8F-5E43-0FC8-0165FFBC6BBA</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>are plata</nameOnSource>
+<nameOnTarget>este pentru</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>0531FD89-6BD8-B867-FAE7-195A7628AE05</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>8D286AE7-B2A3-84DA-B196-DDB532FC0FB0</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

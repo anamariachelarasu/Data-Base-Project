@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Detalii_Camera_Camere_fk" directorySegmentName="seg_0" id="62500225-FA45-F2F5-91ED-09F4B53432AE">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:58:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<sourcePk>8F38558A-5CC8-EB17-A23E-FA61281F4C56</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>specifice pentru</nameOnSource>
+<nameOnTarget>este de tipul</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>39406074-7CBE-A165-1717-4A229C4774CF</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>8A96C298-6D69-2FA7-A27B-38F6AE8CD41B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

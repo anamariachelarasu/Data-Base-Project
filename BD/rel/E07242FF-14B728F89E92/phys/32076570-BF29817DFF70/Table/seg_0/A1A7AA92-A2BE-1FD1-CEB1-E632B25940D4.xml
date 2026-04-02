@@ -1,0 +1,61 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="Plati" directorySegmentName="seg_0" id="A1A7AA92-A2BE-1FD1-CEB1-E632B25940D4">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="id_rezervare" id="3E780ED4-6BBD-6CD0-AF5F-5FC1B4A03B7C">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="metoda_plata" id="4C1AABDA-82FC-1DA0-8011-6CB743036A40">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<defaultValue>card</defaultValue>
+</ColumnProxy>
+<ColumnProxy name="id_plata" id="8F519022-B4AA-D4C2-FBCD-A080C1001530">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="suma_plata" id="E9119859-313D-7327-6C09-3AF6CF6AD58F">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="data_plata" id="F8DC2188-9F61-1D1C-8C5E-657AF6629DD7">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="Plati__IDX" id="1D275B22-E89B-B226-5066-43205B961AAB">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Plati_Rezervari_FK" id="E3132D53-D7A8-E88B-D1EA-4312BD7BFBF6">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Plati_PK" id="84E51708-D396-BF21-5543-0B483CAB7CB3">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev11g>

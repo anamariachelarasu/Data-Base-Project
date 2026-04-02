@@ -1,0 +1,23 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Rezervari_Recenzii_fk" directorySegmentName="seg_0" id="F86950A6-32AE-DAA8-BE3B-82A98C0F676A">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:00:09 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<sourceTransferable>false</sourceTransferable>
+<targetTransferable>false</targetTransferable>
+<sourcePk>5EFC330C-3D8F-5E43-0FC8-0165FFBC6BBA</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>are recenzii</nameOnSource>
+<nameOnTarget>evalueaza</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>0531FD89-6BD8-B867-FAE7-195A7628AE05</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>DF335A51-6772-9B4E-7692-A605A63B7A9B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

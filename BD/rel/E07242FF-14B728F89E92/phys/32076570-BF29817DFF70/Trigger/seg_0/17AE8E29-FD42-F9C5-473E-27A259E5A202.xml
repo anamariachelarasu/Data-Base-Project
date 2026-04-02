@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="trg_Rezervari_data_sosire" directorySegmentName="seg_0" id="17AE8E29-FD42-F9C5-473E-27A259E5A202">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:11:28 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[BEGIN
+  IF (:new.data_sosire <= SYSDATE)
+  THEN
+    RAISE_APPLICATION_ERROR( -20001,
+    		'Data invalida: ' || TO_CHAR( :new.data_sosire, 'DD.MM.YYYY HH24:MI:SS' ) || ' data_sosire trebuie sa fie mai mare decat data sosirii.');
+  END IF;
+END;
+]]></body>
+<triggerTime>BEFORE</triggerTime>
+<table>86943653-6A82-BB89-77AD-D710BC45D45C</table>
+</TriggerOraclev10g>

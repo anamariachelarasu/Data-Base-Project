@@ -1,0 +1,115 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6F0005BC-522D-579D-2D31-4EB6CC071D32" name="Clienti">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>5E3022C8-F21E-1B53-C167-A3F0B79AB603</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_client" id="87D60C97-A3B2-AC59-8A4F-B62806BC368D">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>1F90171D-173A-4267-A1E2-4DD015DAC1C3</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nume" id="90963EC7-0730-F038-B062-8BE127C94372">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>1620A5A3-FF27-CEE5-2109-8C241CF420BC</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<constraintName>Clienti_nume_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(nume) &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="email" id="D5E1330B-BA84-2C0D-AA08-4115EC8AC655">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>61AFE7DE-E3FC-D37A-CE24-EB013C22E67C</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<constraintName>Clienti_email_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="regexp_like(email, &apos;[a-z0-9._%-]+@[a-z0-9._%-]+\.[a-z]{2,4}&apos;)"/>
+</checkConstraint>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefon" id="84C305FC-C529-A7E4-C43D-594337AA150A">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>5A61D721-EB92-715B-BC52-30B4765BC9AE</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<constraintName>Clienti_telefon_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(telefon) = 10"/>
+</checkConstraint>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CNP" id="184F1F69-28BF-6531-7B7D-4B3E9855E4DD">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>CEBA463B-5AAF-D548-C20E-6127570AF1AF</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<constraintName>Clienti_CNP_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>13</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(CNP) = 13"/>
+</checkConstraint>
+<ownDataTypeParameters>13,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E642AB39-8860-D695-6193-0846367C96A2" name="Clienti_PK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>C39DE831-0EEF-C233-16B9-31759D80D148</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="87D60C97-A3B2-AC59-8A4F-B62806BC368D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CFED6152-033C-A038-D31E-EC947C1B1AB6" name="Clienti_CNP_UN">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>577CAFF7-57EB-8D0F-6D21-8129A4528A0F</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="184F1F69-28BF-6531-7B7D-4B3E9855E4DD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

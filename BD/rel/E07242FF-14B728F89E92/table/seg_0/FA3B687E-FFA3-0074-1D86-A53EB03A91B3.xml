@@ -1,0 +1,94 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="FA3B687E-FFA3-0074-1D86-A53EB03A91B3" name="Detalii_Camera">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>39406074-7CBE-A165-1717-4A229C4774CF</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_detalii_camera" id="A52C42E1-5557-D937-65A9-53AB6C70E08D">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>10743499-C1AD-B77A-41C3-5BC0C5C8EEB3</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="facilitati" id="B1B9EFA6-2498-E83E-6CE9-5A3D207C1DCF">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>F5AA5873-817D-4BF0-7792-5CABE623C590</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pret" id="576DA69D-DA30-AF27-F6D6-D18427390228">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>1C59A994-86CB-B84E-000A-73A86E040873</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<constraintName>Detalii_Camera_pret_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="pret &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_hotel" id="6F54AE3C-63E5-1AEB-5136-6550B3E97319">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 10:33:15 UTC</createdTime>
+<generatorID>649ED6BF-D0D7-DDB1-4117-32CD64127737</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5A4A05D6-9BD6-9B6F-E230-632BD8F851D4" referredColumn="68DB6428-58C7-5B66-8235-FF7460BD618F"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2DDE82E5-50AF-EA6D-E0F4-E77274CBB593" name="Detalii_Camera_PK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>8F38558A-5CC8-EB17-A23E-FA61281F4C56</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A52C42E1-5557-D937-65A9-53AB6C70E08D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B4DB7ACC-84D5-4463-303A-6D8C08A346AE" name="Detalii_Camera_Hoteluri_FK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 10:33:15 UTC</createdTime>
+<generatorID>1B2B881D-CF39-94B0-1A68-E4FAF7E03365</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6F54AE3C-63E5-1AEB-5136-6550B3E97319"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

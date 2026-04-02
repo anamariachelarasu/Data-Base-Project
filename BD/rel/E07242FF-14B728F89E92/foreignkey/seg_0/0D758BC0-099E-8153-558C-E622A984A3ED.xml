@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="0D758BC0-099E-8153-558C-E622A984A3ED" containerWithKeyObject="A1A7AA92-A2BE-1FD1-CEB1-E632B25940D4" localFKIndex="E3132D53-D7A8-E88B-D1EA-4312BD7BFBF6" name="Plati_Rezervari_FK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>D7EDAC1E-95E5-3E1A-00BD-F45441451F64</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<referredTableLongName>Rezervari</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>86943653-6A82-BB89-77AD-D710BC45D45C</referredTableID>
+<keyObject>2C571199-61F6-71F2-35CB-28B48D021A4A</keyObject>
+<referredKeyID>2C571199-61F6-71F2-35CB-28B48D021A4A</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_rezervare</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

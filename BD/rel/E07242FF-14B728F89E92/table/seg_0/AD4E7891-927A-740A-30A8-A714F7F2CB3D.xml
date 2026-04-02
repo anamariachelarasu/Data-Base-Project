@@ -1,0 +1,111 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="AD4E7891-927A-740A-30A8-A714F7F2CB3D" name="Recenzii">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>DF335A51-6772-9B4E-7692-A605A63B7A9B</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_recenzie" id="EB0669CF-F78D-8FAB-E145-E13E298FACC8">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>37CCA6D3-334E-3D44-237D-2AB1146FDC33</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="stele" id="4D70B66D-43AD-5A32-37D5-F90132D718C4">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>97E99B5C-5559-459D-1503-513B7DE11F10</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<constraintName>Recenzii_stele_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<defaultValue>1</defaultValue>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>1</beginValue>
+<endValue>5</endValue>
+</rangeDef>
+</listOfRanges>
+</Column>
+<Column name="comentariu" id="BF89D661-59C6-8420-979D-96317C82A334">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>3C1B7680-AA73-A9F1-5909-D35BD92430A3</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="data_recenzie" id="F31DD8E6-A0C2-AF0B-014D-200CBB99ABC7">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>F49DA75D-CFFF-2901-795F-AE4242CAD6B6</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_rezervare" id="A9F1D281-A463-28F9-6210-EB9792ED19E7">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>8E425D65-CC71-0A59-3938-4C7C3C5BD365</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A90C36B5-DC76-DE35-A4B0-E8A008E5FA73" referredColumn="E3D291D9-97B3-DC6A-D533-2B357FE99822"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3FF9CE04-612B-445A-47AF-CDF46E6816BC" name="Recenzii_PK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>965BC9EB-873F-0925-B554-8B8CF76437E6</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EB0669CF-F78D-8FAB-E145-E13E298FACC8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9A9A36C8-BAD8-AEAF-E8E4-01804B6A718B" name="Recenzii_Rezervari_FK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>F86950A6-32AE-DAA8-BE3B-82A98C0F676A</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A9F1D281-A463-28F9-6210-EB9792ED19E7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

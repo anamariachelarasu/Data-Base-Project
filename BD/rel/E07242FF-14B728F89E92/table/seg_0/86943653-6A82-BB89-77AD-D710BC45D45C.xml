@@ -1,0 +1,170 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="86943653-6A82-BB89-77AD-D710BC45D45C" name="Rezervari">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>0531FD89-6BD8-B867-FAE7-195A7628AE05</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_rezervare" id="E3D291D9-97B3-DC6A-D533-2B357FE99822">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>5082CB6D-5040-D443-033A-7AED3A2AEF50</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,20,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="data_sosire" id="13FBA72F-DDA2-3D7A-B4B3-54E24EFB60F1">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>D7A0746E-9B78-38C3-07BF-07499F10FED4</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="data_plecare" id="76BF398A-9879-3AF7-83DA-DC5FD6CCC63F">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>B4FA0913-89F3-F268-7CFD-2BD6001F6F04</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<constraintName>Rezervari_data_plecare_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="data_plecare &gt; data_sosire"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="status" id="C0A37CC1-8842-DC18-9CBA-D754DEAD57A7">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>3950BFED-924A-FE98-9664-B8DF588535CA</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<constraintName>Rezervari_status_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<listOfValues>
+<valueDef value="anulat" description=""/>
+<valueDef value="asteptare" description=""/>
+<valueDef value="confirmat" description=""/>
+<valueDef value="finalizat" description=""/>
+</listOfValues>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_hotel" id="BB7E683C-759B-3319-F392-8AB187157B40">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>5564E685-F66F-CA37-F3C2-274C5AABCED3</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="63D6EC18-3011-3E6B-3E5E-2D3B972B55CE" referredColumn="68DB6428-58C7-5B66-8235-FF7460BD618F"/>
+</associations>
+</Column>
+<Column name="id_detalii_camera" id="B7431BBF-3072-3784-A6DB-52A9ADDA321E">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>EE76066C-27D2-986A-6962-36192085D6BE</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DA565640-F0AC-442F-CD3C-EF73CE474001" referredColumn="A52C42E1-5557-D937-65A9-53AB6C70E08D"/>
+</associations>
+</Column>
+<Column name="id_client" id="CEE5433B-B51B-3967-61DA-9493C001D39E">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>6CADDB32-275E-BA13-0B5F-3E3FE5004969</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6DAA02A0-58B4-87D6-0530-46755CC7CF7F" referredColumn="87D60C97-A3B2-AC59-8A4F-B62806BC368D"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2C571199-61F6-71F2-35CB-28B48D021A4A" name="Rezervari_PK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>5EFC330C-3D8F-5E43-0FC8-0165FFBC6BBA</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E3D291D9-97B3-DC6A-D533-2B357FE99822"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="51C86EF6-85FD-A6E7-2585-BC04965455B7" name="Rezervari_Clienti_FK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>84CD1EF2-35CB-B98A-2A91-306BC9AE5D8E</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CEE5433B-B51B-3967-61DA-9493C001D39E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8367F8F0-D62C-CAFD-B3AD-075D075F2EEF" name="Rezervari_Detalii_Camera_FK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>63DF86C5-ADFA-3426-29DC-0410A8681797</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B7431BBF-3072-3784-A6DB-52A9ADDA321E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7E35F230-732D-2D0B-5365-5DFFF47A3DC1" name="Rezervari_Hoteluri_FK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>1A22C798-D24D-C80F-0BE8-5C2022EF38F7</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BB7E683C-759B-3319-F392-8AB187157B40"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

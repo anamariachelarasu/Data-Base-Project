@@ -1,0 +1,105 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="EB44A0F4-60F6-F51E-7938-CAB4DC5F81D5" name="Camere">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>8A96C298-6D69-2FA7-A27B-38F6AE8CD41B</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_camera" id="7B5024EF-34AA-5F25-346F-B38BC1360567">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>4E87380E-8B6E-792F-E32D-B0EBEA227446</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="capacitate" id="929E1881-CB49-1C5F-3B31-4A3E744B0002">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>AA874924-066A-8747-32BB-DC2C8E49CC2A</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<constraintName>Camere_capacitate_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<defaultValue>1</defaultValue>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>1</beginValue>
+<endValue>6</endValue>
+</rangeDef>
+</listOfRanges>
+</Column>
+<Column name="tip_camera" id="C8405C3C-8B79-C548-7F76-98ADCACAEB4A">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>49D012BB-E130-8C15-940A-0C564246E64E</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<constraintName>Camere_tip_camera_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<listOfValues>
+<valueDef value="apartament" description=""/>
+<valueDef value="double" description=""/>
+<valueDef value="single" description=""/>
+<valueDef value="suite" description=""/>
+</listOfValues>
+<defaultValue>single</defaultValue>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_detalii_camera" id="ED7BF974-C60D-7B9E-8329-82DE5F884570">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>4FAC88E7-2DA2-A1A0-6027-6D50403C4B77</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C0831B4C-EE51-6B77-E45A-C86C2268AC42" referredColumn="A52C42E1-5557-D937-65A9-53AB6C70E08D"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="62B497B7-BBEC-D7E9-5CFF-12737A20A78B" name="Camere_PK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>F68FDC4B-C800-8EF5-3EED-7149349D2C17</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7B5024EF-34AA-5F25-346F-B38BC1360567"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EF30586B-1EB9-C554-2F79-D34F8D339D13" name="Camere_Detalii_Camera_FK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>62500225-FA45-F2F5-91ED-09F4B53432AE</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="ED7BF974-C60D-7B9E-8329-82DE5F884570"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

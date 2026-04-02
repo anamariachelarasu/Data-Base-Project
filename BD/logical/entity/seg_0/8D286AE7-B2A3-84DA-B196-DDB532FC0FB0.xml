@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8D286AE7-B2A3-84DA-B196-DDB532FC0FB0" name="Plati">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:29:38 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_plata" id="07483A28-8578-2B8F-239C-E5B303051397">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:29:44 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="data_plata" id="FC7F2EFF-0F3D-BE0E-432F-ACDDA2BAED79">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:30:01 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="metoda_plata" id="3F1EBD89-A238-A9B7-7B7F-2B85438EA9D7">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:30:19 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<constraintName>Plati_metod_plata_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<listOfValues>
+<valueDef value="card" description=""/>
+<valueDef value="numerar" description=""/>
+<valueDef value="voucher_vacanta" description=""/>
+</listOfValues>
+<defaultValue>card</defaultValue>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="suma_plata" id="477CADA3-564E-A5D2-0990-95128552EF92">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:30:35 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<constraintName>Plati_suma_plata_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="suma_plata &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_rezervare" id="B36D4B74-8332-57A4-40F8-805B21A74C54">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:54:35 UTC</createdTime>
+<generatorID>D7EDAC1E-95E5-3E1A-00BD-F45441451F64</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<referedAttribute>5082CB6D-5040-D443-033A-7AED3A2AEF50</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="06E6BDC8-767E-0D64-4793-459363FA2BF1" name="Plati PK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:29:50 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>07483A28-8578-2B8F-239C-E5B303051397</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

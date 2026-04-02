@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Clienti_Adrese_fk" directorySegmentName="seg_0" id="BD1DDD73-6C9E-3E40-93D9-0D053BF2147D">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:02:18 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<sourcePk>C39DE831-0EEF-C233-16B9-31759D80D148</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>are adresa</nameOnSource>
+<nameOnTarget>este detinuta de</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>5E3022C8-F21E-1B53-C167-A3F0B79AB603</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>797288FF-D8D0-8D80-D5BC-F2C530C05417</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

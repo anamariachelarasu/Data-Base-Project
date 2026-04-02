@@ -1,0 +1,54 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="Clienti" directorySegmentName="seg_0" id="6F0005BC-522D-579D-2D31-4EB6CC071D32">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="CNP" id="184F1F69-28BF-6531-7B7D-4B3E9855E4DD">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="telefon" id="84C305FC-C529-A7E4-C43D-594337AA150A">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_client" id="87D60C97-A3B2-AC59-8A4F-B62806BC368D">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="nume" id="90963EC7-0730-F038-B062-8BE127C94372">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="email" id="D5E1330B-BA84-2C0D-AA08-4115EC8AC655">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Clienti_PK" id="E642AB39-8860-D695-6193-0846367C96A2">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="Clienti_CNP_UN" id="CFED6152-033C-A038-D31E-EC947C1B1AB6">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev11g>

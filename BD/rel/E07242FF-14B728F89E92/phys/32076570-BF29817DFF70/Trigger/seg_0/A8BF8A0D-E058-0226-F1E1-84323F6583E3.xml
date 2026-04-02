@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="trg_Plati_data_plata" directorySegmentName="seg_0" id="A8BF8A0D-E058-0226-F1E1-84323F6583E3">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:09:17 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[BEGIN
+  IF (:new.data_plata <= SYSDATE)
+  THEN
+    RAISE_APPLICATION_ERROR( -20001,
+    		'Data invalida: ' || TO_CHAR( :new.data_plata, 'DD.MM.YYYY HH24:MI:SS' ) || ' data_sosire trebuie sa fie mai mare decat data platii.');
+  END IF;
+END;]]></body>
+<triggerTime>BEFORE</triggerTime>
+<table>A1A7AA92-A2BE-1FD1-CEB1-E632B25940D4</table>
+</TriggerOraclev10g>

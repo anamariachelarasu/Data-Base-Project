@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="trg_Recenzii_data_recenzie" directorySegmentName="seg_0" id="EC4BC24B-0FEA-2C3C-6ED8-F64458690A41">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:10:48 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[BEGIN
+  IF (:new.data_recenzie <= SYSDATE)
+  THEN
+    RAISE_APPLICATION_ERROR( -20001,
+    		'Data invalida: ' || TO_CHAR( :new.data_recenzie, 'DD.MM.YYYY HH24:MI:SS' ) || ' data_sosire trebuie sa fie mai mare decat data recenziei.');
+  END IF;
+END;
+]]></body>
+<triggerTime>BEFORE</triggerTime>
+<table>AD4E7891-927A-740A-30A8-A714F7F2CB3D</table>
+</TriggerOraclev10g>

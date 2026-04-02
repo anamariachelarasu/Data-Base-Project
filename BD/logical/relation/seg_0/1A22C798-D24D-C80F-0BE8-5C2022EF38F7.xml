@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Hoteluri_Rezervari_fk" directorySegmentName="seg_0" id="1A22C798-D24D-C80F-0BE8-5C2022EF38F7">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:53:45 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<engineerTo>
+<item key="E07242FF-A8EC-FE04-9605-14B728F89E92" value="true"/>
+</engineerTo>
+<sourcePk>E946372F-D1A8-1063-063E-7944FC66DA3A</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>are</nameOnSource>
+<nameOnTarget>este facuta la</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>297552FC-1F5D-791E-30D0-86E5F8E98E89</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>0531FD89-6BD8-B867-FAE7-195A7628AE05</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

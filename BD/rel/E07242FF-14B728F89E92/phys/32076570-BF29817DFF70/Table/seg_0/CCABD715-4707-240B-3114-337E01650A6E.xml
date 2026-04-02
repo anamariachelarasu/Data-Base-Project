@@ -1,0 +1,60 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="Adrese" directorySegmentName="seg_0" id="CCABD715-4707-240B-3114-337E01650A6E">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="strada" id="003F3DD7-2994-F27B-9981-C0624F13D5FD">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="cod_postal" id="418838A6-2910-B9E5-BA66-84CC68C4B7A4">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_adresa" id="69C77BFE-EEE2-5A36-3260-7D4C3A59D778">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_client" id="9BE3E34D-4A4F-F0EF-2445-1CDA88CA69AB">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="oras" id="EEE5B255-DB94-785F-00ED-7868F5954BE0">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="Adrese__IDX" id="0E0DC60A-8AEC-18F1-0ECF-00A9A53FC0D3">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Adrese_Clienti_FK" id="0732F79D-D41E-BE90-7BCA-87CFA22F8299">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Adrese_PK" id="C2C7CF94-C098-C16D-5392-2C3CB0A85C85">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:08:33 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev11g>

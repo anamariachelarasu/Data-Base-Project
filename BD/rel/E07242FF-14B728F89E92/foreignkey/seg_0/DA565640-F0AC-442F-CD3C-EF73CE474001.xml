@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="DA565640-F0AC-442F-CD3C-EF73CE474001" containerWithKeyObject="86943653-6A82-BB89-77AD-D710BC45D45C" localFKIndex="8367F8F0-D62C-CAFD-B3AD-075D075F2EEF" name="Rezervari_Detalii_Camera_FK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>63DF86C5-ADFA-3426-29DC-0410A8681797</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<referredTableLongName>Detalii_Camera</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>FA3B687E-FFA3-0074-1D86-A53EB03A91B3</referredTableID>
+<keyObject>2DDE82E5-50AF-EA6D-E0F4-E77274CBB593</keyObject>
+<referredKeyID>2DDE82E5-50AF-EA6D-E0F4-E77274CBB593</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>id_detalii_camera</refColNames>
+<transferable>false</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

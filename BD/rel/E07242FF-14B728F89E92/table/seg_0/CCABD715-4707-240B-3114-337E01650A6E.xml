@@ -1,0 +1,118 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CCABD715-4707-240B-3114-337E01650A6E" name="Adrese">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>797288FF-D8D0-8D80-D5BC-F2C530C05417</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_adresa" id="69C77BFE-EEE2-5A36-3260-7D4C3A59D778">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>A0E0D61A-8EB7-7DCD-9156-9CCD10A813D4</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="strada" id="003F3DD7-2994-F27B-9981-C0624F13D5FD">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>629A34F8-23A6-9D42-B2FB-244FDC98D0D3</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cod_postal" id="418838A6-2910-B9E5-BA66-84CC68C4B7A4">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>AAB1F319-2F1A-0AA8-41F9-6DD8A94BC68F</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<constraintName>Adrese_cod_postal_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>6</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(cod_postal) = 6"/>
+</checkConstraint>
+<ownDataTypeParameters>6,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="oras" id="EEE5B255-DB94-785F-00ED-7868F5954BE0">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>88C17A16-A9D0-D6E9-1D9C-65BCF1EDA250</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_client" id="9BE3E34D-4A4F-F0EF-2445-1CDA88CA69AB">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>7D9D1C83-414B-A3DD-98F3-5B082A8C1920</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="503A8884-E6DE-2822-1EC8-51D85294B433" referredColumn="87D60C97-A3B2-AC59-8A4F-B62806BC368D"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C2C7CF94-C098-C16D-5392-2C3CB0A85C85" name="Adrese_PK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>768D307A-9AEB-CC13-C803-56D2CBED2CF9</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="69C77BFE-EEE2-5A36-3260-7D4C3A59D778"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0E0DC60A-8AEC-18F1-0ECF-00A9A53FC0D3" name="Adrese__IDX">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>BD1DDD73-6C9E-3E40-93D9-0D053BF2147D</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="9BE3E34D-4A4F-F0EF-2445-1CDA88CA69AB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0732F79D-D41E-BE90-7BCA-87CFA22F8299" name="Adrese_Clienti_FK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>BD1DDD73-6C9E-3E40-93D9-0D053BF2147D</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9BE3E34D-4A4F-F0EF-2445-1CDA88CA69AB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

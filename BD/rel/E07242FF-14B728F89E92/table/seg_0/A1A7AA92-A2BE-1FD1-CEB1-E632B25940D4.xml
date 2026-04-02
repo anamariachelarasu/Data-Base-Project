@@ -1,0 +1,124 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A1A7AA92-A2BE-1FD1-CEB1-E632B25940D4" name="Plati">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>8D286AE7-B2A3-84DA-B196-DDB532FC0FB0</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_plata" id="8F519022-B4AA-D4C2-FBCD-A080C1001530">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>07483A28-8578-2B8F-239C-E5B303051397</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="data_plata" id="F8DC2188-9F61-1D1C-8C5E-657AF6629DD7">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>FC7F2EFF-0F3D-BE0E-432F-ACDDA2BAED79</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="metoda_plata" id="4C1AABDA-82FC-1DA0-8011-6CB743036A40">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>3F1EBD89-A238-A9B7-7B7F-2B85438EA9D7</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<constraintName>Plati_metod_plata_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<listOfValues>
+<valueDef value="card" description=""/>
+<valueDef value="numerar" description=""/>
+<valueDef value="voucher_vacanta" description=""/>
+</listOfValues>
+<defaultValue>card</defaultValue>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="suma_plata" id="E9119859-313D-7327-6C09-3AF6CF6AD58F">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>477CADA3-564E-A5D2-0990-95128552EF92</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<constraintName>Plati_suma_plata_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="suma_plata &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_rezervare" id="3E780ED4-6BBD-6CD0-AF5F-5FC1B4A03B7C">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>B36D4B74-8332-57A4-40F8-805B21A74C54</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0D758BC0-099E-8153-558C-E622A984A3ED" referredColumn="E3D291D9-97B3-DC6A-D533-2B357FE99822"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="84E51708-D396-BF21-5543-0B483CAB7CB3" name="Plati_PK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 08:52:59 UTC</createdTime>
+<generatorID>06E6BDC8-767E-0D64-4793-459363FA2BF1</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8F519022-B4AA-D4C2-FBCD-A080C1001530"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1D275B22-E89B-B226-5066-43205B961AAB" name="Plati__IDX">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<ownerDesignName>BD</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>D7EDAC1E-95E5-3E1A-00BD-F45441451F64</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="3E780ED4-6BBD-6CD0-AF5F-5FC1B4A03B7C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E3132D53-D7A8-E88B-D1EA-4312BD7BFBF6" name="Plati_Rezervari_FK">
+<createdBy>anama</createdBy>
+<createdTime>2025-12-07 09:03:14 UTC</createdTime>
+<generatorID>D7EDAC1E-95E5-3E1A-00BD-F45441451F64</generatorID>
+<ownerDesignName>BD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3E780ED4-6BBD-6CD0-AF5F-5FC1B4A03B7C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
